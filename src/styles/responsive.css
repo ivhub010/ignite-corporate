@@ -1,0 +1,50 @@
+@media (max-width: 1024px) {
+  .grid-4 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .grid-3 {
+    grid-template-columns: repeat(2, 1fr);
+  }
+  .footer-grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (max-width: 768px) {
+  .nav-links {
+    display: none;
+  }
+  .hamburger {
+    display: flex;
+  }
+  .hero-home h1 {
+    font-size: 38px;
+  }
+  .hero-inner h1 {
+    font-size: 30px;
+  }
+  .steps {
+    grid-template-columns: 1fr;
+  }
+  .form-grid {
+    grid-template-columns: 1fr;
+  }
+  .stats-bar .wrap {
+    gap: 28px;
+  }
+  .footer-grid {
+    grid-template-columns: 1fr;
+  }
+  .section-head h2 {
+    font-size: 28px;
+  }
+}
+@media (max-width: 480px) {
+  .grid-4,
+  .grid-3,
+  .grid-2 {
+    grid-template-columns: 1fr;
+  }
+  .hero-home h1 {
+    font-size: 30px;
+  }
+}

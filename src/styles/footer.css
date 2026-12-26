@@ -1,0 +1,87 @@
+footer {
+  background: var(--footer-dark);
+  color: rgba(255, 255, 255, 0.7);
+  padding-top: 80px;
+}
+.footer-grid {
+  display: grid;
+  grid-template-columns: 1.4fr 1fr 1fr 1.2fr;
+  gap: 40px;
+  padding-bottom: 56px;
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  padding-top: 56px;
+}
+.footer-grid img.f-logo {
+  height: 40px;
+  margin-bottom: 18px;
+}
+.footer-grid p {
+  font-size: 14.5px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.55);
+}
+.footer-grid h3 {
+  color: var(--white);
+  font-size: 15px;
+  margin-bottom: 18px;
+  font-family: "Montserrat Variable", sans-serif;
+  font-weight: 700;
+}
+.footer-links {
+  list-style: none;
+}
+.footer-links li {
+  margin-bottom: 11px;
+}
+.footer-links a {
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 14.5px;
+}
+.footer-links a:hover {
+  color: var(--orange-hover);
+}
+.ig-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 6px;
+}
+.ig-grid a {
+  aspect-ratio: 1/1;
+  background: rgba(255, 255, 255, 0.06);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 4px;
+  overflow: hidden;
+}
+.ig-grid img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+}
+.social-row {
+  display: flex;
+  gap: 10px;
+  margin-top: 18px;
+}
+.social-circle {
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: rgba(255, 255, 255, 0.08);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  color: var(--white);
+  font-size: 15px;
+}
+.social-circle:hover {
+  background: var(--orange);
+}
+.footer-bottom {
+  border-top: 1px solid rgba(255, 255, 255, 0.08);
+  text-align: center;
+  padding: 22px 0;
+  font-size: 13px;
+  color: rgba(255, 255, 255, 0.4);
+}

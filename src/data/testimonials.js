@@ -1,0 +1,80 @@
+export default [
+  {
+    img: "https://ignite.ae/wp-content/uploads/2018/04/rashid.jpg",
+    q: "IGNITE Corporate Wellness has redefined what the Vibrant Living program is to P&G. From the flexibility of working with the team to the variety of initiatives available by the team to offer our organization, we have trusted Ignite to lead and execute our Company Wellness Program, with huge results and positive feedback from our employees. Thank You, on behalf of P&G",
+    n: "Rashed Al Sadiq",
+    r: "HR BAM Finance & Accounting AP/ HR Site Operations Leader, P&G",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2018/04/Fadi-Chamat.jpg",
+    q: "IGNITE corporate wellness have been instrumental in the success of our NRG wellness program. They helped build and structure the program and now part & parcel of our corporate family. After all, they have been our trusted partner for the past 5 years and will remain so as long as its driven by the passion of its founder Guillaume.",
+    n: "Fadi Chamat",
+    r: "Omnicom Media Group, Regional Executive Director – People Team",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/10/1648149503416.jpeg",
+    q: "We had an offsite meeting last week with booking.com colleagues traveling from all over Europe and we asked the IGNITE team to organize team activities on the beach. Guillaume was very supportive and accommodating from the beginning. We received so much positive feedback from colleagues, it was really fun, energetic, and very well-organized.",
+    n: "William Simanjuntak",
+    r: "Strategic Partnerships Manager, Booking.com",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/10/Osman-Wasl-pic.png",
+    q: "Ignite helped wasl Owners Association by employing professional trainers and providing a professional management format to run the health club which has led to an increased revenue stream for the association. As a community manager I would recommend Ignite to other communities who have a requirement for premier services for high end clientele.",
+    n: "Muhammad Osman Mumtaz",
+    r: "Association Officer, Property Management",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/10/Kwame-Kwakye-Aboagye.jpg",
+    q: "As a new team based in different parts of the world, the activities organized by IGNITE were really good as they taught us valuable lessons about working together and trusting each other. This was the second activity with Ignite and in both cases, it has proven to be fun and very appropriate for developing team skills.",
+    n: "Kwame Kwakye Aboagye",
+    r: "Financing Solutions and Operations Support Manager",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2019/10/Daniel-Wood-2.png",
+    q: "We are a leading offshore law firm and engaged IGNITE to help us conceptualise an outdoor and active event for our referring law firms. IGNITE produced the 'Walkers Beach Olympiad' in 2012 and have managed it for us for the last 6 years – growing from 40 participants to 170+ in 2018.",
+    n: "Daniel Wood",
+    r: "Partner, Walkers (Dubai) LLP",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/10/Katie-Fyfe38.jpg",
+    q: "We chose Ignite to run our corporate team building activity at one of our Deloitte events based on the energy and team spirit they had exuded at a previous event I had attended. The day was a great success and the Ignite team were very professional and set the right tone for an afternoon full of competitive and fun activities.",
+    n: "Katie Fyfe",
+    r: "HR Assistant Director, Deloitte Professional Services (DIFC) Limited",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2018/05/Yahia-Maher.jpg",
+    q: "Jotun the market leader of Paints industry in UAE. Big part of Jotun's leadership is because of the strong relationships we maintain with diversified groups of customers. Ignite helped us with maintaining and strengthening these relationships, which made every activity we had with Ignite meet its objectives perfectly.",
+    n: "Yahia Maher",
+    r: "Marketing Manager, Jotun",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2018/05/Botan-Osman.jpg",
+    q: "We would like to thank IGNITE for helping to organise our annual team building afternoon. The manner in which they conducted the games as well as the level of enthusiasm on the day left everyone in great spirits. A special thanks to Isobel for all of her help and guidance before the day.",
+    n: "Botan Osman",
+    r: "Managing Director, Restrata",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2019/04/testi-07.jpg",
+    q: "I just wanted to say a huge thank you for everything the IGNITE team did to make our event run so well. Everything turned out perfectly, while running smoothly. Our executive members are very happy with how it went, and we've had feedback from staff that this is the best staff event they've been to.",
+    n: "Adnan El Balbissi",
+    r: "HR & Admin Manager, RAK ICC",
+  },
+  {
+    img: "",
+    q: "It was an absolute pleasure working with the IGNITE team who assisted us with two corporate sports inspired teambuilding days. They provided a creative solution that met the brief and the onsite delivery was fantastic. The team are professional and enthusiastic.",
+    n: "Fiona Swaffield",
+    r: "Event Director and Managing Partner, Siren Events",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/03/Gabriel-Nassar-Geberit.jpg",
+    q: "On behalf of all the team at Geberit Gulf Representative Office, I would like to thank the staff at Ignite for a well prepared and conducted Team Building afternoon prepared specifically to bring out the best of team cooperation and spirit in a fun enjoyable series of games.",
+    n: "Gabriel Nassar",
+    r: "MD, Geberit Gulf Rep. Office",
+  },
+  {
+    img: "https://ignite.ae/wp-content/uploads/2020/10/Ajay-Deloitte.jpg",
+    q: "In the month of June, we had a team building activity focused through sports activities, with the IGNITE team for 160 Deloitte M.E. Risk Advisory professionals. The IGNITE team was just amazing – well-planned, very structured, organized, understanding, adaptable to change on the fly; and very enthusiastic.",
+    n: "Ajay B",
+    r: "Senior Manager, Deloitte Risk Advisory Team",
+  },
+];
