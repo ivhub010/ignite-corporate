@@ -93,7 +93,10 @@ export function ServiceGrid({ kind }) {
   }
   function close() {
     setSelected(null);
-    requestAnimationFrame(() => lastButton.current?.focus());
+
+    requestAnimationFrame(() => {
+      lastButton.current?.focus({ preventScroll: true });
+    });
   }
 
   return (
